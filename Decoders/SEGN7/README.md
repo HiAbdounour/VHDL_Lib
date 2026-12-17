@@ -1,7 +1,7 @@
 # SEGN7
 
 SEGN7 is a combinatory element that converts a binary word of 4 bits to a special 7-bits bus in order to "print" the corresponding
-number on a 7 segments display.\
+number on a 7 segments display.
 
 **SEGN7 assumes the 7 segments display use a NEGATIVE logic** : a logical '0' turns a LED on.
 
