@@ -1,5 +1,5 @@
 VHDL_Lib is a repo containing various VHDL components. These components are built primarily with the aim of practising VHDL
-but they can (maybe) be useful for other projects.\
+but they can (maybe) be useful for other projects.
 
 Every component is classified according to its type (counter, gate, decoders, ...). Each component has its own folder with the following items :
 - the VHDL code (``ENTITY`` and ``ARCHITECTURE``)
