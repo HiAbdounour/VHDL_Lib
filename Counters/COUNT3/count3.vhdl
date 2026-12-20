@@ -6,17 +6,17 @@ ENTITY count3 IS
 	PORT(
 		CLK: IN std_logic;
 		CLRN: IN std_logic;
-		o: OUT std_logic;
+		o: OUT std_logic
 	);
 END ENTITY;
 
 ARCHITECTURE arch_count3 OF count3 IS
 	SIGNAL mirro: std_logic;
-	SIGNAL co: std_logic_vector(1 DOWNTO 0) := "00";
+	SIGNAL co: std_logic_vector(1 DOWNTO 0) <= "00";
 BEGIN
 	o <= mirro;
 	
-	p: PROCESS(CLK,CLRN)
+	p: PROCESS(CLK,CLRN) IS
 	BEGIN
 		IF CLRN='0' THEN
 			mirro <= '0';
