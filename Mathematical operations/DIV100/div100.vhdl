@@ -5,7 +5,7 @@ USE ieee.numeric_std.ALL;
 ENTITY div100 IS
 	PORT(
 		e: IN std_logic_vector(7 DOWNTO 0);
-		q: OUT std_logic_vector(3 DOWNTO 0);
+		q: OUT std_logic_vector(3 DOWNTO 0)
 	);
 END ENTITY;
 
