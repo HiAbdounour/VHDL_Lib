@@ -12,7 +12,7 @@ END ENTITY;
 
 ARCHITECTURE arch_count3 OF count3 IS
 	SIGNAL mirro: std_logic;
-	SIGNAL co: std_logic_vector(1 DOWNTO 0) <= "00";
+	SIGNAL co: std_logic_vector(1 DOWNTO 0);
 BEGIN
 	o <= mirro;
 	
