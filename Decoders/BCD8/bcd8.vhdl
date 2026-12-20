@@ -4,7 +4,7 @@ USE ieee.std_logic_1164.ALL;
 ENTITY bcd8 IS
 	PORT(
 		b: IN std_logic_vector(7 DOWNTO 0);
-		bcd: OUT std_logic_vector(11 DOWNTO 0);
+		bcd: OUT std_logic_vector(11 DOWNTO 0)
 	);
 END ENTITY;
 
