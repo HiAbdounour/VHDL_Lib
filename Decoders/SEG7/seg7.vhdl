@@ -5,7 +5,7 @@ USE ieee.numeric_std.ALL;
 ENTITY seg7 IS
 	PORT(
 		b4: IN std_logic_vector(3 DOWNTO 0);
-		hx: OUT std_logic_vector(6 DOWNTO 0);
+		hx: OUT std_logic_vector(6 DOWNTO 0)
 	);
 END ENTITY;
 
